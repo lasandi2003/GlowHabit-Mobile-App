@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">GlowHabit</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Habits -->
+    <string name="habit_title_hint">Habit title</string>
+    <string name="habit_target_hint">Target per day</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+
+    <!-- Mood Journal -->
+    <string name="mood_journal_title">Mood Journal</string>
+    <string name="mood_journal_subtitle">Track your moods</string>
+    <string name="recent_moods">Recent moods</string>
+
+    <!-- Hydration -->
+    <string name="current_hydration">Hydration</string>
+    <string name="enter_ml">Enter ml</string>
+    <string name="daily_goal_ml">Goal (ml)</string>
+    <string name="add">Add</string>
+
+    <!-- Misc -->
+    <string name="streak_3_day">3-Day Streak</string>
+    <string name="calendar">Calendar</string>
+</resources>
+
+
